@@ -3,78 +3,291 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Website</title>
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="navbuttons.css" />
+    <title>Contact | Lihan</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <meta
+      name="description"
+      content="Get in touch with Lihan — student developer building software, AI systems, and robots from New Zealand."
+    />
   </head>
   <body>
-    <img class="image-gradient" src="gradient.png" alt="gradient" />
+    <img class="image-gradient" src="/gradient.png" alt="" />
     <div class="layer-blur"></div>
 
     <div class="container">
       <header>
         <h1 class="logo">LIHAN</h1>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+      </header>
 
-  <nav>
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a class="active" href="contact.html">Contact</a>
-</nav>
-   <section class="contact" id="contact">
-  <div class="contact-content">
+      <main>
+        <div class="contact-page">
 
-    <h2>Contact</h2>
+          <!-- HERO -->
+          <section class="contact-hero">
+            <div class="tag-box">
+              <div class="tag">CONTACT</div>
+            </div>
+            <h1 class="contact-title">Let's talk.</h1>
+            <p class="contact-subtitle">
+              I read every message and reply when I can. Whether it's a project
+              idea, a quick question, or just a hello — there's a channel below
+              that fits.
+            </p>
+            <p class="contact-lead">
+              Email is fastest for anything substantive. For everything else,
+              pick whichever platform is easiest for you.
+            </p>
+          </section>
 
-    <p>
-      The best way to reach me is by email. I read every message and reply when I can.
-    </p>
+          <!-- CHANNELS -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-num">/01</span>
+              <h2 class="section-title">Direct channels</h2>
+            </div>
+            <p class="section-subtitle">
+              Pick whichever you prefer. They all lead to the same inbox.
+            </p>
 
-    <p>
-      You can also find me at school, usually working on something related to technology.
-    </p>
+            <div class="channels-grid">
+              <a class="channel-card" href="mailto:lihan@example.com">
+                <span class="channel-icon" aria-hidden="true">📧</span>
+                <div class="channel-meta">Primary · Fastest</div>
+                <h3 class="channel-label">Email</h3>
+                <div class="channel-handle">lihan@example.com</div>
+                <span class="channel-cta">Send a message →</span>
+              </a>
 
-    <div class="contact-buttons">
+              <a
+                class="channel-card"
+                href="https://www.instagram.com/lihanbadenhorst/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="channel-icon" aria-hidden="true">📷</span>
+                <div class="channel-meta">Visual · Casual</div>
+                <h3 class="channel-label">Instagram</h3>
+                <div class="channel-handle">@lihanbadenhorst</div>
+                <span class="channel-cta">Open profile →</span>
+              </a>
 
-      <a href="mailto:your-email@gmail.com" class="contact-button">
-        <img src="https://www.google.com/s2/favicons?domain=gmail.com&sz=64" alt="Email icon">
-        Email
-      </a>
+              <a
+                class="channel-card"
+                href="https://github.com/lihanbadenhorst"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="channel-icon" aria-hidden="true">💻</span>
+                <div class="channel-meta">Code · Open source</div>
+                <h3 class="channel-label">GitHub</h3>
+                <div class="channel-handle">@lihanbadenhorst</div>
+                <span class="channel-cta">View repos →</span>
+              </a>
 
-      <a href="https://www.instagram.com/lihanbadenhorst/" 
-         target="_blank" 
-         class="contact-button">
-        <img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=64" alt="Instagram icon">
-        Instagram
-      </a>
+              <div class="channel-card channel-card-static">
+                <span class="channel-icon" aria-hidden="true">🏫</span>
+                <div class="channel-meta">In person · School</div>
+                <h3 class="channel-label">Taradale High</h3>
+                <div class="channel-handle">Hawke's Bay, NZ</div>
+                <span class="channel-cta">Tue–Fri · School hours</span>
+              </div>
+            </div>
+          </section>
 
+          <!-- WHAT TO WRITE ABOUT -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-num">/02</span>
+              <h2 class="section-title">What to write about</h2>
+            </div>
+            <p class="section-subtitle">
+              A quick guide to getting a useful reply. Skip to the category
+              that fits.
+            </p>
+
+            <div class="message-grid">
+              <article class="message-card">
+                <span class="message-eyebrow">/a</span>
+                <h3 class="message-title">Collaborations</h3>
+                <p class="message-desc">
+                  Building something together — open-source, hackathons, NZ
+                  youth tech events. Include a short summary and a link if
+                  you have one.
+                </p>
+              </article>
+
+              <article class="message-card">
+                <span class="message-eyebrow">/b</span>
+                <h3 class="message-title">Robotics &amp; FLL</h3>
+                <p class="message-desc">
+                  Questions about FIRST LEGO League, FTC, robot design, or
+                  strategy — especially happy to help teams just getting
+                  started.
+                </p>
+              </article>
+
+              <article class="message-card">
+                <span class="message-eyebrow">/c</span>
+                <h3 class="message-title">Mentorship</h3>
+                <p class="message-desc">
+                  Stuck on a project, looking for code review, or learning
+                  something specific. Free for students — please be patient
+                  with replies.
+                </p>
+              </article>
+
+              <article class="message-card">
+                <span class="message-eyebrow">/d</span>
+                <h3 class="message-title">Just saying hi</h3>
+                <p class="message-desc">
+                  Genuinely welcome. I don't always reply to those, but I do
+                  read them. If you enjoyed a project, I'd love to hear
+                  about it.
+                </p>
+              </article>
+            </div>
+          </section>
+
+          <!-- AVAILABILITY -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-num">/03</span>
+              <h2 class="section-title">Availability</h2>
+            </div>
+            <p class="section-subtitle">
+              I'm a student, so my response window isn't 24/7 — but I'm
+              around.
+            </p>
+
+            <div class="availability-card">
+              <div class="availability-header">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="status-text">Open to messages</span>
+              </div>
+
+              <div class="availability-grid">
+                <div class="availability-cell">
+                  <div class="cell-label">Avg. response</div>
+                  <div class="cell-value">~ 24–48h</div>
+                  <div class="cell-foot">A few days during school terms</div>
+                </div>
+                <div class="availability-cell">
+                  <div class="cell-label">Time zone</div>
+                  <div class="cell-value">NZST</div>
+                  <div class="cell-foot">UTC+12 · Hawke's Bay</div>
+                </div>
+                <div class="availability-cell">
+                  <div class="cell-label">Best window</div>
+                  <div class="cell-value">5 – 9 PM</div>
+                  <div class="cell-foot">Weekdays, NZ time</div>
+                </div>
+                <div class="availability-cell">
+                  <div class="cell-label">Quiet periods</div>
+                  <div class="cell-value">Holidays</div>
+                  <div class="cell-foot">Replies may be slower</div>
+                </div>
+              </div>
+
+              <p class="availability-note">
+                If something is urgent and more than 10 days have passed with
+                no reply, please send a polite follow-up. School eats my
+                inbox alive.
+              </p>
+            </div>
+          </section>
+
+          <!-- FAQ -->
+          <section class="section">
+            <div class="section-header">
+              <span class="section-num">/04</span>
+              <h2 class="section-title">Frequently asked</h2>
+            </div>
+            <p class="section-subtitle">
+              The questions I get most often. Click to expand.
+            </p>
+
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Do you take on freelance or paid projects?</summary>
+                <div class="faq-answer">
+                  Not right now — I'm a full-time student. But I'm always open
+                  to free, interesting collaborations, especially anything
+                  that has a real community impact.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Are you available for mentorship?</summary>
+                <div class="faq-answer">
+                  Yes, especially for younger students getting into robotics
+                  or programming. Reach out via email with what you'd like
+                  help with — I'll try to point you to a good resource, even
+                  if I can't do 1:1 sessions regularly.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Can I reuse your code or projects?</summary>
+                <div class="faq-answer">
+                  Most of my public projects are MIT or Apache-2.0 — feel free
+                  to fork, learn from, and build on them. Credit is
+                  appreciated but not required. For CrisisConnect or anything
+                  commercial, please ask first.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>What's your timezone and school schedule?</summary>
+                <div class="faq-answer">
+                  I'm in New Zealand (NZST, UTC+12). School runs roughly
+                  9 AM – 3:30 PM, weekdays. Replies outside school hours
+                  are common but inconsistent.
+                </div>
+              </details>
+
+              <details class="faq-item">
+                <summary>Will you sponsor or promote my product?</summary>
+                <div class="faq-answer">
+                  Probably not — I don't do sponsored posts. If your tool is
+                  genuinely useful for what I build, I'll happily feature
+                  it because I want to, not because of compensation.
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <!-- CTA -->
+          <section class="cta-block">
+            <h2 class="cta-title">Still thinking about it?</h2>
+            <p class="cta-subtitle">
+              The worst that happens is I take a few days to reply.
+            </p>
+            <div class="cta-buttons">
+              <a href="mailto:lihan@example.com" class="btn-about-me">
+                Email me
+              </a>
+              <a href="about.html" class="btn-even-more">
+                Read about me first
+              </a>
+            </div>
+          </section>
+
+          <footer class="site-foot">
+            <span>© <span id="year"></span> Lihan</span>
+            <span class="dot">·</span>
+            <span>Built with curiosity.</span>
+          </footer>
+        </div>
+      </main>
     </div>
 
-    <h3>If you are writing about</h3>
-
-    <ul>
-      <li>
-        <strong>Jobs:</strong> I am not looking right now, but thank you for reaching out.
-      </li>
-
-      <li>
-        <strong>Speaking:</strong> Include the date, audience size, and travel details.
-      </li>
-
-      <li>
-        <strong>Products:</strong> A short description and link are enough.
-      </li>
-
-      <li>
-        <strong>Projects:</strong> I enjoy thoughtful messages about my work.
-      </li>
-    </ul>
-
-    <h3>Response time</h3>
-
-    <p>
-      I usually reply within a few days, but sometimes it may take longer.
-      If it has been more than two weeks and it is urgent, feel free to send a follow-up.
-    </p>
-
-  </div>
-</section>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
